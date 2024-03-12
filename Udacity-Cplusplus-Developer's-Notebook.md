@@ -1,20 +1,44 @@
-# Part 01:Welcome
-## Module 01:Orientation
-### Lesson 01:Welcome to the C++ Developer Nanodegree Program    
-#### Concept 01:Intro   
-## Module 02:Career Support
+# Part 01:Welcome - Module 01:Orientation
+## Lesson 01:Welcome to the C++ Developer Nanodegree Program    
+### Concept 01:Intro     
+### Concept 02:Prerequisites      
+### Concept 03:Courses
+### Concept 04:Projects
+### Concept 05:David Silver
+### Concept 06:Stephen Welch
+### Concept 07:Andreas Haja    
+### Concept 08:Bjarne Stroustrup
+### Concept 09:Reviews  
+### Concept 10:Knowledge   
+### Concept 11:Student Hub    
+202403122317
 
-# Part 02:Foundations
-## Module 01:Foundations
+## Lesson 02:Introduction to C++  
+### Concept 01:C++
+### Concept 02:C++ History
+### Concept 03:C++ Today
+### Concept 04:Modern C++
+### Concept 05:C++ Core Guidelines
+### Concept 06:Standard Library
+### Concept 07:Compilation
+### Concept 08:Build Tools
+### Concept 09:Installation
+### Concept 10:Editors
+### Concept 11:Style
+### Concept 12:Debugging
+ 
+## Lesson 03:Workspaces
 
-# Part 03:Object-Oriented Programming
-## Module 01:Object-Oriented Programming
+# Part 01:Welcome - Module 02:Career Support
 
-# Part 04:Memory Management
-## Module 01:Memory Management
+# Part 02:Foundations - Module 01:Foundations
 
-# Part 05:Concurrency
-## Module 01:Concurrency
+# Part 03:Object-Oriented Programming - Module 01:Object-Oriented Programming
 
-# Part 06:Career Services
-# Part 07:Capstone
+# Part 04:Memory Management - Module 01:Memory Management
+
+# Part 05:Concurrency - Module 01:Concurrency
+
+# Part 06:Career Services - Module 01:Career Services
+
+# Part 07:Capstone - Module 01:Capstone
