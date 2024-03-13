@@ -11,7 +11,6 @@
 ### Concept 09:Reviews  
 ### Concept 10:Knowledge   
 ### Concept 11:Student Hub    
-202403122317
 
 ## Lesson 02:Introduction to C++  
 ### Concept 01:C++
