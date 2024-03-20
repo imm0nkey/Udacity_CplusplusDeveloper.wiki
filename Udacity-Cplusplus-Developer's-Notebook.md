@@ -19,6 +19,8 @@
 ### Concept 04:Modern C++
 ### Concept 05:C++ Core Guidelines
 ### Concept 06:Standard Library
+Guideline SL.1: Use libraries wherever possible.       
+Guideline SL.2: Prefer the standard library to other libraries.     
 ### Concept 07:Compilation
 ### Concept 08:Build Tools
 ### Concept 09:Installation
