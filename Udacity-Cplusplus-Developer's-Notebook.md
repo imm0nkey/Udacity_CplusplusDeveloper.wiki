@@ -40,12 +40,70 @@ int main() {
 ```
 ### Concept 11:Style
 ### Concept 12:Debugging
+```c++
+#include <iostream>
+#include <string>
+#include <vector>
+
+int main() { 
+  std::vector<std::string> brothers{"David", "Ethan", "Adam"};
+  for (std::string const& brother : brothers) {
+    std::cout << "Hello " << brother << "!\n"; 
+  }
+}
+```
  
 ## Lesson 03:Workspaces
+### Concept 01: Introduction to Workspaces
+### Concept 02: Notebook Workspaces
+### Concept 03: Terminal Workspaces
+### Concept 04: Desktop Workspaces
+### Concept 05: Submitting Projects
+### Concept 06: Resetting and Refreshing Workspaces
 
 # Part 01:Welcome - Module 02:Career Support
+## Lession 01: Get Help with Your Account       
+### Concept 01: FAQ
+### Concept 02: Support
+
+## Lession 02: Knowledge, Community, and Careers
+### Concept 01: Getting Help
+### Concept 02: Knowledge
+### Concept 03: Student Hub
+### Concept 04: Community Initiatives
+### Concept 05: Career Services
 
 # Part 02:Foundations - Module 01:Foundations
+## Lesson 01: Welcome
+### Concept 01: Welcome!
+### Bjarne Talks About the C++ Language
+### Bjarne on How to Learn C++
+### The Core Guidelines
+
+## Lesson 02: Introduction to the C++ Language
+### Concept 01: Intro
+### Concept 02: CODE: Write and Run Your First C++ Program
+```c++
+int main() {
+    
+}
+```
+```c++
+g++ main.cpp
+./a.exe
+```
+### Concept 03: Compiled Languages vs Scripted Languages
+### Concept 04: C++ Output and Language Basics
+
+### Concept 05: CODE:
+
+## Lesson 03: A* Search   
+
+## Lesson 04: Writing Multifile Programs
+
+## Lesson 05: Build an OpenStreetMap Route Planner
+
+## Lesson 06: Course Outro
 
 # Part 03:Object-Oriented Programming - Module 01:Object-Oriented Programming
 
