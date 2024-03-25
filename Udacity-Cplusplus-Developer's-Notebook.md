@@ -94,8 +94,63 @@ g++ main.cpp
 ```
 ### Concept 03: Compiled Languages vs Scripted Languages
 ### Concept 04: C++ Output and Language Basics
+```c++
+#include <iostream>
+using std::cout;
 
-### Concept 05: CODE:
+int main() {
+    cout << "Hello!" << "\n";
+}
+```
+### Concept 05: CODE: Send Output to the Console
+### Concept 06: How to Store Data
+### Concept 07: Bjarne Introduces C++ Types
+### Concept 08: Primitive Variable Types
+```c++
+#include <iostream>
+#include <string>
+using std::cout;
+
+int main() {
+    int a = 9;
+    std::string b;
+    b = "Here is a string";
+    cout << a << "\n";
+    cout << b << "\n";
+}
+```
+### Concept 09: What is a Vector?
+### Concept 10: C++ Vectors
+```c++
+#include <iostream>
+#include <vector>
+using std::cout;
+using std::vector;
+
+int main() {
+    vector<int> v1{0,1,2};
+    vector<int> v2 = {3,4,5};
+    vector<int> v3;
+    v3 = {6,7,8};
+    cout << "1d initial ok"<<"\n";
+    cout << v1[2] << "\n";
+    cout << v2[0] << "\n";
+    cout << v3[1] << "\n";
+
+    vector<vector<int>> v2d {{1,2},{7,8}};
+    cout << "2d initial ok"<<"\n";
+    cout << v2d[1][1] << "\n";
+}
+```
+### Concept 11: C++ Comments
+```c++
+// You can use two forward slashes for single line comments.
+/*
+For longer comments,
+you can enclose the text with an opening slash-star and closing star-slash.
+*/
+```
+### Concept 12: Using Auto
 
 ## Lesson 03: A* Search   
 
