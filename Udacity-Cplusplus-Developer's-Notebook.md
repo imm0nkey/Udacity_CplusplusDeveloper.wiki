@@ -151,6 +151,48 @@ you can enclose the text with an opening slash-star and closing star-slash.
 */
 ```
 ### Concept 12: Using Auto
+```c++
+#include <iostream>
+#include <vector>
+using std::vector;
+using std::cout;
+
+int main() {
+    auto i = 5;
+    auto v_6 = {1, 2, 3, 7, 8, 9};
+    cout << "Variables declared and initialized without explicitly stating type!" << "\n";
+
+    for (auto i:v_6) {
+        cout << i << " ";
+    }
+    cout << "\n";
+}
+```
+### Concept 13: CODE: Store a Grid in Your Program        
+```c++
+#include <iostream>
+#include <vector>
+using std::cout;
+using std::vector;
+
+int main() {
+    vector<vector<int>> board {
+        {0, 1, 0, 0, 0, 0},
+        {0, 1, 0, 0, 0, 0},
+        {0, 1, 0, 0, 0, 0},
+        {0, 1, 0, 0, 0, 0},
+        {0, 0, 0, 0, 1, 0}
+    };
+}
+```
+### Concept 14: Getting Ready for Printing       
+### Concept 15:
+### Concept 16:
+### Concept 17:
+### Concept 18:
+### Concept 19:
+
+
 
 ## Lesson 03: A* Search   
 
