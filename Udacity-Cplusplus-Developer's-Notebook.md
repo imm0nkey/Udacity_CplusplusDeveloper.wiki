@@ -185,14 +185,258 @@ int main() {
     };
 }
 ```
-### Concept 14: Getting Ready for Printing       
-### Concept 15:
-### Concept 16:
-### Concept 17:
-### Concept 18:
-### Concept 19:
+### Concept 14: Getting Ready for Printing                  
+### Concept 15: Working with Vectors            
+```c++
+#include <iostream>
+#include <vector>
+using std::vector;
+using std::cout;
 
+int main() {
+    vector<int> a = {0, 1, 2, 3, 4};
+    cout << a[0];
+    cout << a[1];
+    cout << a[2];
+    cout << "\n";
+    cout << a.size() << "\n";
 
+    vector<vector<int>> b = {
+        {1, 1, 2, 3},
+        {2, 1, 2, 3},
+        {3, 1, 2, 3}
+    };
+    cout << b[2][1];
+    cout << "\n";
+    cout << b.size() << "x" << b[0].size() << "\n";
+}
+```
+### Concept 16: For Loops
+```c++
+#include <iostream>
+#include <vector>
+using std::cout;
+using std::vector;
+
+int main() {
+    for (int i=0; i < 5; i++) {
+        cout << i << "\n";
+    }
+
+    auto i = 1;
+    auto c = i++;
+    cout << "Post-increment example:" << "\n";
+    cout << "The value of c is: " << c << "\n";
+    cout << "The value of i is: " << i << "\n";
+    cout << "\n";
+
+    i = 1;
+    c = ++i;
+    cout << "Pre-increment example:" << "\n";
+    cout << "The value of c is: " << c << "\n";
+    cout << "The value of i is: " << i << "\n";
+    cout << "\n";
+
+    i--;
+    cout << "Decrement example:" << "\n";
+    cout << "The value of i is: " << i << "\n";
+
+    vector<int> a {1, 2, 3, 4, 5};
+    for (int i: a) {
+        cout << i << "\n";
+    }
+}
+```
+### Concept 17: Functions      
+```c++
+#include <iostream>
+#include <string>
+using std::cout;
+using std::string;
+
+void PrintStrings(string a, string b) {
+    cout << a << " " << b << "\n";
+}
+
+int main() {
+    string s1 = "C++ is";
+    string s2 = "super awesome.";
+    PrintStrings(s1, s2);
+}
+```
+```c++
+#include <iostream>
+using std::cout;
+
+int AdditionFunction(int i, int j) {
+    return i + j;
+}
+
+int main() {
+    auto d = 3;
+    auto f = 7;
+    cout << AdditionFunction(d, f) << "\n";
+}
+```
+```c++
+#include <iostream>
+#include <vector>
+using std::cout;
+using std::vector;
+
+int AdditionFunction(vector<int> v) {
+    int sum = 0;
+    for (int num: v) {
+        sum += num;
+    }
+    return sum;
+}
+
+int main() {
+    vector<int> v {1, 2, 3};
+    cout << AdditionFunction(v) << "\n";
+}
+```
+### Concept 18: CODE: Print the Board          
+```c++
+#include <iostream>
+#include <vector>
+using std::cout;
+using std::vector;
+
+void PrintBoard(vector<vector<int>> board) {
+    int row = board.size();
+    int col = board[0].size();
+    
+    for(int i=0; i < row; i++) {
+        for(int j=0; j < col; j++) {
+            cout << board[i][j];
+        }
+        cout << "\n";
+    }
+}
+
+int main() {
+    vector<vector<int>> board{
+        {0, 1, 0, 0, 0, 0},
+        {0, 1, 0, 0, 0, 0},
+        {0, 1, 0, 0, 0, 0},
+        {0, 1, 0, 0, 0, 0},
+        {0, 0, 0, 0, 1, 0}
+    };
+    PrintBoard(board);
+}
+```
+### Concept 19: If Statements and While Loops
+```c++
+#include <iostream>
+using std::cout;
+
+int main() {
+    bool a = true;
+    if (a) {
+        cout << "Hooray! You made it into the if statement!" << "\n";
+    }
+}
+```
+```c++
+#include <iostream>
+using std::cout;
+
+int main() {
+    auto i = 0;
+    while (i < 5) {
+        cout << i << "\n";
+        i++;
+    }
+}
+```
+```c++
+#include <iostream>
+using std::cout;
+
+int main() {
+    int i = 1;
+    while (i <= 10) {
+        if (i % 2 == 0) {
+            cout << i << "\n";
+        }
+        i++;
+    }
+}
+```
+### Concept 20: Reading from a File
+```c++
+#include <iostream>
+#include <string>
+#include <fstream>
+
+void file_open_testing() {
+    std::fstream my_file;
+    my_file.open("files/1.board");
+    if (my_file) {
+        std::cout << "we have this file" << "\n";
+    }
+    else {
+        std::cout << "we DON'T have this file" << "\n";
+    }
+}
+
+void reading_data_from_stream() {
+    std::fstream my_file("files/1.board");
+    if(my_file) {
+        std::cout << "The file stream has been created!" << "\n";
+        std::string line;
+        while (getline(my_file, line)) {
+            std::cout << line << "\n";
+        }
+    }
+}
+
+int main() {
+    file_open_testing();
+    reading_data_from_stream();
+}
+```
+### Concept 21: CODE: Read the Board from a File     
+```c++
+#include <iostream>
+#include <string>
+#include <vector>
+using std::cout;
+using std::string;
+using std::vector;
+
+#include <fstream>
+using std::fstream;
+
+void ReadBoardFile(string file_path) {
+    fstream board_file(file_path);
+    if(board_file) {
+        string line;
+        while(getline(board_file,line)) {
+            cout << line << "\n";
+        }
+    }
+    else {
+        cout << "no such file " << file_path << "\n";
+    }
+}
+
+int main() {
+    string file_path = "files/1.board";
+    ReadBoardFile(file_path);
+}
+```
+### Concept 22: Processing Strings  
+
+### Concept 23:
+### Concept 24:
+### Concept 25:
+### Concept 26:
+### Concept 27:
+### Concept 28:
+### Concept 29:
 
 ## Lesson 03: A* Search   
 
